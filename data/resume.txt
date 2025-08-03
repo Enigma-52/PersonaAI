@@ -1,0 +1,90 @@
+Rohit Singh
+# rohitsingh.work.25@gmail.com
+ï Rohit Singh
+
+§ Enigma-52
+
+ Portfolio
+
+Ð Leetcode
+
+ +91 - 9836991327
+
+Ð Codeforces
+
+Ð Codechef
+
+Upwork
+
+Experience
+Jul 2025 – Present
+
+FrontPage (YC S21)
+
+Software Engineer
+Bengaluru, India
+• Designing and building the entire backend architecture from scratch using Node.js, Kafka, and PostgreSQL for a
+new AI-driven stock market insights platform focused on Indian retail investors.
+• Developing scalable APIs, data pipelines, and scheduled cron jobs integrating third-party ﬁnancial data and
+LLM-powered analytics.
+
+Feb 2025 – Jun 2025
+
+FrontPage (YC S21)
+
+Software Engineer Intern
+Bengaluru, India
+• Revamped the entire community-facing website, including architecture and UI/UX, and developed a new Private
+Clubs system supporting exclusive, invite-only investment groups.
+• Built a full-stack prototype delivering AI-generated insights on stock trends and fundamentals using scalable
+Node.js APIs and a responsive frontend.
+
+Vizmo
+
+Aug 2024 – Jan 2025 ( 6 months )
+
+Backend Developer Intern
+Remote , India
+• Worked closely with the CTO to design and implement a comprehensive data retention policy covering all product
+aspects, ensuring compliance and eﬃcient data management.
+• Migrated existing workﬂows to the Temporal execution platform and implemented comprehensive tests.
+
+Technical Skills
+Languages: C++, Javascript , Typescript
+Web Technologies:: HTML, CSS, Node.js, Express.js, React.js, TailwindCSS , Redux
+Database Technologies: MySQL , PostgreSQL , MongoDB, Firebase Storage
+Cloud : Google Compute Engine, Firebase Functions , GCP Monitoring
+Others : Docker , RabbitMQ , Redis , Jest , Puppeteer
+
+Projects
+BuildStack | React.js, TypeScript, PostgreSQL, Redis, Docker, RabbitMQ GCP | Github | Live
+• Developed a scalable microservices platform using TypeScript, Node.js, and Docker, deployed on Google Cloud
+Platform with 99.9% uptime and PostgreSQL (Supabase) database integration through Prisma ORM.
+• Implemented advanced caching and monitoring using Redis, MongoDB for event logging, and GCP Monitoring,
+resulting in 40% faster response times and real-time tracking of 20+ system metrics.
+• Engineered real-time notiﬁcation system using RabbitMQ hosted on Google Compute Engine and implemented
+automated uptime monitoring for all services.
+Buildr | React.js, Node.js , Express.js , Firebase , TailwindCSS , MUI | Github | Live
+•
+
+A portfolio platform for developers using ReactJS, Firebase Storage, Firestore (NoSQL DB), and Cloud Functions to
+create, showcase, and manage professional portfolios with lifetime hosting and no restrictions for 200+ users
+
+WorkWay | Tailwind , Node.js , Express.js, Cloud Firestore | Github | Live
+• Leveraged the Greenhouse Jobs API using JavaScript and Node.js to automatically retrieve and compile a
+comprehensive list of 24,000+ job listings attracting 500+ users from 40+ countries.
+
+Education
+Heritage Institute of Technology
+
+2021 - 2025 (Final Year)
+
+B.Tech in Computer Science Engineering ( CGPA: 8.67 ) [7th Sem]
+
+Kolkata,India
+
+Achievements
+• Attained a rating of 1413 ( Specialist ) on Codeforces ( Proﬁle ) through 50+ contests and solved 1000+ problems
+• Achieved a rating of 1837 on Leetcode ( Proﬁle ), among the top 8% of total users.
+
+

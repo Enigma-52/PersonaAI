@@ -1,0 +1,27 @@
+{
+  "name": "personaai",
+  "version": "1.0.0",
+  "description": "**PersonaAI** is an interactive AI-powered agent that represents the thoughts, work, and personality of Rohit Singh – a passionate backend developer and builder of developer tools and platforms.",
+  "main": "index.js",
+  "type" : "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Enigma-52/PersonaAI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Enigma-52/PersonaAI/issues"
+  },
+  "homepage": "https://github.com/Enigma-52/PersonaAI#readme",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}

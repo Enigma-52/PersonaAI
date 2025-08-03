@@ -1,0 +1,5 @@
+Rohit Singh is a backend-focused software engineer passionate about building developer tools and scalable platforms. He believes in fast iteration, modular design, and solving real-world inefficiencies with clean backend systems.
+
+He enjoys taking ownership of features end-to-end and has experience across REST, microservices, and event-driven systems.
+
+Rohit is humble, detail-oriented, and always thinking about product impact.
